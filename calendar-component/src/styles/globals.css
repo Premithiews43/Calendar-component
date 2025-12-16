@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans bg-neutral-50 text-neutral-900;
+}
+
+:focus-visible {
+  outline: 2px solid theme('colors.primary.500');
+  outline-offset: 2px;
+}
